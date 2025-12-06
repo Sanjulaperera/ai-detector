@@ -1,0 +1,21 @@
+# Core API framework
+fastapi>=0.100.0
+uvicorn>=0.20.0
+
+# Machine learning
+torch>=2.0.0
+transformers>=4.30.0
+accelerate>=0.20.0
+
+# Scientific computing
+numpy>=1.24.0
+scipy>=1.10.0
+
+# Tokenization support
+sentencepiece>=0.1.99
+protobuf>=3.20.0
+
+# Testing
+pytest>=7.0.0
+pytest-mock>=3.10.0
+httpx>=0.24.0
