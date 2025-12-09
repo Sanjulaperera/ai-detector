@@ -30,7 +30,7 @@ The ensemble fusion uses dynamic weighting based on text perplexity to optimize 
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/ai-detector.git
+git clone https://github.com/Sanjulaperera/ai-detector.git
 cd ai-detector
 
 # Create virtual environment
